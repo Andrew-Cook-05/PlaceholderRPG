@@ -58,4 +58,8 @@ SPD = speed
 Using this knowledge, you must delve into the Dungeon to defeat the terrible Xylograth in order to reclaim the powerful scroll of digerence!
 
 
+(Credit to MiniAudio for the game's audio library)
+https://github.com/mackron/miniaudio
+
+
 
